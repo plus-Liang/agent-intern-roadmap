@@ -1,5 +1,113 @@
 [
   {
+    "platform": "shixiseng",
+    "job_id": "inn_umtsyijqpnr0",
+    "title": "全栈开发工程师",
+    "company": "华志企业咨询",
+    "city": "深圳",
+    "salary": "薪资面议",
+    "url": "https://www.shixiseng.com/intern/inn_umtsyijqpnr0?pcm=pc_SearchList",
+    "description": "【职位描述】\n我们正在寻找具备 2 年以上 Web 开发经验的全栈开发工程师，负责平台 Web 站点、管理后台及微信小程序的开发与迭代维护，参与技术方案设计与功能全流程落地。\n\n【岗位职责】\n1、负责 Web 端产品的功能开发与日常维护，覆盖职位、投递、用户、订单及消息工单等核心业务模块\n2、负责微信小程序的开发与迭代，与 Web 端共用后端接口，保障多端功能与体验一致\n3、参与数据模型与 API 设计，落地支付、消息通知、文件上传等核心业务流程\n4、排查线上问题，持续优化产品性能与用户使用体验\n5、参与产品需求讨论，输出清晰、可落地的技术方案\n6、编写规范的类型定义与校验逻辑，保障代码可验证、易维护\n\n【任职要求】\n1、熟练使用 TypeScript 与 React，有 Next.js App Router 实际项目经验\n2、熟悉关系型数据库与 ORM 框架，能够独立设计表结构并编写业务查询\n3、具备良好的问题分析能力，能够从根因出发定位并解决问题\n4、重视代码简洁性与可维护性，规避不必要的复杂设计\n5、中文沟通流畅，能够无障碍阅读英文技术文档\n6、有微信小程序 / Taro 开发、支付系统集成、从 0 到 1 产品上线经验者优先\n\n岗位信息：\n1、工作方式：远程 / 混合办公可选，工作时间弹性\n2、薪资待遇：面议\n3、经验要求：2 年以上 Web 开发经验\n4、小型扁平化团队，可全程参与产品决策，快速看到功能上线效果\n\n有意申请者，请发送简历并附上你参与过的项目或个人作品链接。",
+    "publish_date": "2026-12-05",
+    "job_type": "实习"
+  },
+  {
+    "platform": "shixiseng",
+    "job_id": "inn_j8jnnfutd6ck",
+    "title": "AI大模型体验官",
+    "company": "博特智能",
+    "city": "深圳",
+    "salary": "薪资面议",
+    "url": "https://www.shixiseng.com/intern/inn_j8jnnfutd6ck?pcm=pc_SearchList",
+    "description": "【职位描述】\nAI大模型体验官\n我们在做什么\n我们为大学生提供 Token Plan 大模型套餐，让同学用得起 Qwen、GLM、DeepSeek、Kimi等主流模型。现在招募校园大使。\n\n【岗位职责】\n1在校园内推广 Token Plan：面向宿舍、班级、社团、实验室、技术社群做真实使用场景的介绍\n2帮同学完成第一步：注册、配置 API Key、把模型接进 WorkBuddy、DeepSeek Harness这类工具，跑通第一个 demo\n3在小红书、B站、知乎、QQ群等渠道发布真实使用体验，并招募更多同学\n\n【任职要求】\n硬性：\n1在校大学生，本科或研究生均可，专业不限\n2会用至少一种 AI 编程或 AI 办公工具：WorkBuddy、DeepSeek Harness、Claude Code、ZCode等\n3真正用过大模型 token，知道 token 怎么计费、上下文和额度是什么\n4会配置 API Key：改 base_url、在工具里选模型这类基础问题\n软性：表达清楚、说到做到、愿意主动找人聊，不社恐\n\n工作形式与时间\n线上为主，校园开展为辅；每周投入 8–15 小时，时间弹性，不影响上课和考试周\n表现优秀者可获转正机会或区域校园负责人资格\n\n你能得到\n免费 token 额度，自己的 AI 工具随便用\n第一时间接触新模型、新工具，比同学早半年上手\n真实可写进简历的项目经历和推荐信\n完整的推广培训包：话术、演示脚本、常见问题手册\n\n报名方式\n发送“简历 + 一段 200 字自我介绍”，自我介绍请写明：\n你用过哪些 AI 工具，最熟的是哪个\n你配置过哪些模型的 API Key，遇到过什么问题，怎么解决的\n你打算在自己学校怎么开展",
+    "publish_date": "2026-12-05",
+    "job_type": "实习"
+  },
+  {
+    "platform": "shixiseng",
+    "job_id": "inn_ajlfzr7xtwvd",
+    "title": "嵌入式开发工程师",
+    "company": "深圳万用",
+    "city": "深圳",
+    "salary": "150-250/天",
+    "url": "https://www.shixiseng.com/intern/inn_ajlfzr7xtwvd?pcm=pc_SearchList",
+    "description": "【职位描述】\nPosition Overview\n\nAs an Embedded Engineer Intern, you will work alongside our senior hardware, firmware, and mechanical engineers to support the design, prototyping, and testing of intelligent control systems. Your work will span across embedded software development, electronic circuit integration, and mechanical assembly, giving you a holistic product development experience within a fast‑paced and mission‑driven environment.\n\nKey Responsibilities\n\nDevelop, debug, and maintain embedded firmware for ESP32 and other microcontrollers in power distribution and control applications.\n\nAssist in the integration of electronic components (PCBs, sensors, communication modules) into mechanical enclosures and assemblies.\n\nParticipate in the prototyping, assembly, and testing of electromechanical systems, including both hardware and software validation.\n\nConduct performance and reliability testing on DC power modules and control boards, including data collection and analysis.\n\nCollaborate with cross‑functional teams (electrical, mechanical, and software) to ensure seamless system integration.\n\nAssist in mechanical design reviews and thermal management of enclosures using CAD software when needed.\n\nSupport engineering teams with day‑to‑day project coordination, lab activities, and component procurement.\n\nPrepare technical reports, analyze engineering documentation, and compile/summarize UL certification submission materials as required.",
+    "publish_date": "2026-12-05",
+    "job_type": "实习"
+  },
+  {
+    "platform": "ncss",
+    "job_id": "TDSe5fBKbXFthw5RJzMGMW",
+    "title": "AI大模型大模型训练师（音视频方向）",
+    "company": "优才云集（杭州）科技有限公司",
+    "city": "杭州",
+    "salary": "4-5千元/月",
+    "url": "https://www.ncss.cn/student/jobs/detail/TDSe5fBKbXFthw5RJzMGMW.html",
+    "description": "<p>&nbsp;</p><p>一、视频内容描述</p><p>观看影片、电视剧、动漫等多类型视频，客观、完整地描述视频场景、人物主体、画面元素、镜头语言及艺术风格，输出简练、准确、生动且具唯一性的标注文本，真实还原视频内容。</p><p><br/></p><p>二、AI 结果评测</p><p>依据评测规则对 AI 生成的视频分析报告进行打分、标错与改写，准确识别描述中的错误、遗漏与不当表述，给出客观、规范的评测结论，保障评测结果准确可靠。</p><p><br/></p><p>三、质量与规范执行</p><p>严格遵守项目标注规范、评测标准及数据保密要求，保持标注口径一致，配合质量抽检与返修工作，确保交付数据准确、规范、可追溯。</p><p><br/></p><p>四、效率与协作</p><p>按计划完成每日标注与评测任务，及时反馈规则疑问与共性问题，参与经验总结与规则优化，持续提升标注质量与工作效率。</p><p><br/></p>",
+    "publish_date": "2026-12-05",
+    "job_type": "正式"
+  },
+  {
+    "platform": "ncss",
+    "job_id": "RDFbnbbDDrZP6q57CzuPZF",
+    "title": "物理仿真引擎算法工程师",
+    "company": "广州凡拓数字创意科技股份有限公司",
+    "city": "广州",
+    "salary": "30-60千元/月",
+    "url": "https://www.ncss.cn/student/jobs/detail/RDFbnbbDDrZP6q57CzuPZF.html",
+    "description": "1.参与自研物理仿真引擎的架构设计与核心算法的研发与实现，包括刚体、布料、流体仿真技术；\n2.开发基于GPU的物理引擎，包括碰撞算法、矩阵运算、数值解算等；\n3.负责多物理场仿真的建模、求解、分析工作；\n4.解决仿真工程中遇到的高难度数值计算、收敛性、精度和性能瓶颈等关键问题；\n5. 优化引擎性能，提高引擎渲染质量和仿真精度；\n6. 构建完善的仿真工具链和API接口，支持科研、具身智能仿真及工业落地的闭环仿真；\n7.与软件、产品团队合作，确保仿真模型和真实世界数据的一致性，并驱动产品设计优化。",
+    "publish_date": "2026-12-05",
+    "job_type": "正式"
+  },
+  {
+    "platform": "ncss",
+    "job_id": "QvPpAMUSSfrcBFWbNw2tUT",
+    "title": "机器人算法工程师（运动控制方向）",
+    "company": "浙江中控信息产业股份有限公司",
+    "city": "杭州",
+    "salary": "14-18千元/月",
+    "url": "https://www.ncss.cn/student/jobs/detail/QvPpAMUSSfrcBFWbNw2tUT.html",
+    "description": "岗位职责：1、负责机器人系统（如机械臂、足式、轮臂等）的底层控制控制算法研发、调试和测试；2、负责机器人控制相关SDK的开发、调试和测试；3、根据项目场景，完成机器人测试、生产用程序的编写，确保产品质量和稳定性；4、负责相关技术文档的编写；5、负责跟进算法的最新发展及在产品中的应用。任职要求：1、硕士及以上学历，机器人、自动化、计算机、数学相关专业；2、具备机械臂、足式、轮臂等机器人控制算法研发项目经验；熟悉ROS、MoveIt等相关软件平台；熟练使用机器人仿真训练平台，如Gazebo等；3、熟练掌握机器人运动学建模、运动学正逆解、路径轨迹规划、避障等算法；4、熟练掌握C++、Python编程语言；5、善于团队合作，具备良好的内外部沟通协调能力。",
+    "publish_date": "2026-12-05",
+    "job_type": "正式"
+  },
+  {
+    "platform": "ncss",
+    "job_id": "HHND4ThVYWXxdkuET1Ea8K",
+    "title": "算法工程师",
+    "company": "深圳雷电防务技术有限公司",
+    "city": "深圳",
+    "salary": "15千元/月",
+    "url": "https://www.ncss.cn/student/jobs/detail/HHND4ThVYWXxdkuET1Ea8K.html",
+    "description": "{\"gwzz\":\"1、负责算法调研、新算法设计及算法可行性分析，撰写算法设计报告；\\n2、负责算法的仿真验证，撰写算法仿真报告；\\n3、协助软件开发人员完成算法的软件设计；\\n4、负责解决项目研发过程中算法相关的技术问题，分析试验数据，改进算法。\",\"rzzg\":\"1、电子、信息类相关专业，硕士及以上学历；\\n2、具备雷达或电子对抗系方面的信号和数据处理算法设计经验，且算法已在项目中使用并验证；\\n3、深入理解并掌握典型雷达或电子对抗方面的信号和数据处理算法；\\n4、具备扎实的信号与系统、数字信号处理等专业基础知识以及数学功底；\\n5、具有较强的技术文档编写能力和文献查找阅读能力，英语6级及以上；\\n6、精通Matlab编程，具有良好的编码规范和调试能力；\\n7、具有较强的执行力、学习能力和钻研能力。\",\"xzfl\":\"18w-25w\"}",
+    "publish_date": "2026-12-05",
+    "job_type": "正式"
+  },
+  {
+    "platform": "ncss",
+    "job_id": "6rfpH1jERh3299xr1Thpuv",
+    "title": "运动控制算法工程师（博士）",
+    "company": "广州凡拓数字创意科技股份有限公司",
+    "city": "广州",
+    "salary": "40-60千元/月",
+    "url": "https://www.ncss.cn/student/jobs/detail/6rfpH1jERh3299xr1Thpuv.html",
+    "description": "1、负责人形机器人的整体运动规划算法应用及测试，包括手臂运动规划、双臂协同、力控等算法的开发与优化，确保机器人运动的高效性及稳定性；\n2、负责双臂机器人的正逆运动学求解、动力学建模，以及机器人强化学习/模仿学习算法的开发、追踪与优化，提升机器人的运动精度和智能化水平；\n3、实现机器人双臂操作任务，包括双臂协同抓取、搬运等复杂操作任务的算法开发与优化，确保机器人能完成负责的操作任务；\n4、将前沿的规划与控制算法应用于实际场景，解决现场机器人规控问题，确保算法在实际应用中的有效性和稳定性。",
+    "publish_date": "2026-12-05",
+    "job_type": "正式"
+  },
+  {
+    "platform": "niuke",
+    "job_id": "398550",
+    "title": "多模态大模型评测和训练",
+    "company": "上海人工智能实验室",
+    "city": "上海",
+    "salary": "300-400/天",
+    "url": "https://www.nowcoder.com/jobs/detail/398550",
+    "description": "1.参与主流多模态大模型的评测以及benchmark建立。\n2.参与多模态大模型的训练和微调。\n3.将研究成果投稿到机器学习/计算机视觉顶会顶刊。\n\n1.计算机、人工智能、软件工程等相关专业在读硕博生和高潜本科生。\n2.熟练掌握Python、PyTorch 等编程语言和深度学习框架，有较强的工程实现能力。\n3.熟悉经典的多模态大模型，如QwenVL、DeepSeek、InternVL、GPT-4o、Gemini等。\n4.在CVPR、ICCV、ECCV、NeurIPS、ICML、ICLR等人工智能会议上发表论文者优先。\n5.能线下实习6个月及以上 (实习地点：上海徐汇区国际传媒港L1栋)。\n\n【薪资福利】\n本硕每天300元，博士每天400元，有餐补，实验室有健身房和各种体育运动场地，组内算力充足，Mentor有丰富的工程项目和论文发表经验(Google Scholar累计3000余次引用，多篇TPAMI/CVPR/ICCV/ECCV/NeurIPS中稿论文)，实习期间表现优秀的同学可以推荐申请联培博士/星启计划/海外名校读博机会。",
+    "publish_date": "2026-12-05",
+    "job_type": "实习"
+  },
+  {
     "platform": "ncss",
     "job_id": "qc71hhR9rGLgYqTUsdKW8",
     "title": "强化学习算法工程师",
@@ -260,18 +368,6 @@
     "salary": "200-400/天",
     "url": "https://www.shixiseng.com/intern/inn_aw7s1swpafzj?pcm=pc_SearchList",
     "description": "【岗位职责】\n1、负责公司机器人产品机电控制系统设计与开发工作;\n2、负责产品相关嵌入式处理器的底层驱动开发、运控功能开发;\n3、负责解决嵌入式软件系统相关问题，具备产品全生命周期管理思维，从较长远角度思考软件稳定性建设;\n4、负责协同硬件开发，参与硬件选型，并配合硬件工程师完成相关功能调试和测试;\n5、负责产品开发、调试、维护、生产、交付等各项软件相关工作和相关文档的撰写等;\n\n【任职要求】\n1、本科及以上学历，电子、自动化、通信、计算机、人工智能等相关专业;\n2、熟悉ARM Cortex-M/A系列、RISC-V等架构开发固件程序;\n3、熟悉C/C++语言，具有良好的编程习惯，逻辑分析能力强;\n4、可熟练编写硬件驱动(UART/2C/SPI/CAN等)，熟练掌握FPGA协同逻辑;\n5、熟悉常用执行器和传感器;\n6、具有很强的责任心、沟通和协调能力和抗压能力;",
-    "publish_date": "2026-12-04",
-    "job_type": "实习"
-  },
-  {
-    "platform": "shixiseng",
-    "job_id": "inn_ajlfzr7xtwvd",
-    "title": "嵌入式开发工程师",
-    "company": "深圳万用",
-    "city": "深圳",
-    "salary": "150-250/天",
-    "url": "https://www.shixiseng.com/intern/inn_ajlfzr7xtwvd?pcm=pc_SearchList",
-    "description": "【职位描述】\nPosition Overview\n\nAs an Embedded Engineer Intern, you will work alongside our senior hardware, firmware, and mechanical engineers to support the design, prototyping, and testing of intelligent control systems. Your work will span across embedded software development, electronic circuit integration, and mechanical assembly, giving you a holistic product development experience within a fast‑paced and mission‑driven environment.\n\nKey Responsibilities\n\nDevelop, debug, and maintain embedded firmware for ESP32 and other microcontrollers in power distribution and control applications.\n\nAssist in the integration of electronic components (PCBs, sensors, communication modules) into mechanical enclosures and assemblies.\n\nParticipate in the prototyping, assembly, and testing of electromechanical systems, including both hardware and software validation.\n\nConduct performance and reliability testing on DC power modules and control boards, including data collection and analysis.\n\nCollaborate with cross‑functional teams (electrical, mechanical, and software) to ensure seamless system integration.\n\nAssist in mechanical design reviews and thermal management of enclosures using CAD software when needed.\n\nSupport engineering teams with day‑to‑day project coordination, lab activities, and component procurement.\n\nPrepare technical reports, analyze engineering documentation, and compile/summarize UL certification submission materials as required.",
     "publish_date": "2026-12-04",
     "job_type": "实习"
   },
@@ -1453,6 +1549,18 @@
   },
   {
     "platform": "niuke",
+    "job_id": "476486",
+    "title": "大模型算法工程师",
+    "company": "沃达福",
+    "city": "北京",
+    "salary": "300-600/天",
+    "url": "https://www.nowcoder.com/jobs/detail/476486",
+    "description": "岗位基本要求\n1大学本科及以上学历，计算机、人工智能、市场营销等相关专业优先\n2对人工智能技术有浓厚兴瘦，热悉常用的产品和工具，有较强的学习能力和解决问题能力\n3.具备良好的团队合作精神和沟通能力，有较强的学习能力和解决问题的能力。\n\n具备以下条件优先\n1、有Ai产品、用户产品实习经验优先：\n2、对大模型行业了解，有过Ai coding经验优先；\n岗位亮点\n1,参与大模型的用户产品探索，了解人工智能技术和产品设计前沿趋势，提升自己的产品能力。\n2,与一流的产品经理和开发团队合作，学习和掌握产品设计和开发流程，了解产品上线和运营的全过程\n3.团队氛国好，可获得丰富的实践经验，参与产品的设计、测试和优化，锻炼问题解决和团队合作能力。",
+    "publish_date": "2026-12-04",
+    "job_type": "实习"
+  },
+  {
+    "platform": "niuke",
     "job_id": "475649",
     "title": "大模型算法工程师",
     "company": "中创宇峰(成都)信息技术咨询有限责任公司",
@@ -1628,6 +1736,18 @@
     "salary": "200-600/天",
     "url": "https://www.nowcoder.com/jobs/detail/471312",
     "description": "1.负责LLM模型的训练和调优，以满足特定业务场景需求;\n2.负责大模型相关的数据处理，包括数据爬取、数据增强、数据清洗、数据标注及后处理等;\n3.与其他团队成员紧密合作,完成模型集成及部署，保障模型稳定运行及持续优化;\n4.研究和应用新的NLP技术和趋势，深入理解底层算法原理,以支持业务创新和发展;\n\n1.本科及以上学历;\n2.扎实的机器学习、深度学习和自然语言处理理论基础,具备优秀的工程开发能力,有 LLM模型训练和调优经验;\n3.熟悉PyTorch,TensorFlow等深度学习平台，熟练掌握Python/Java/Go/C++其中一门编程语言;\n4.能够对领域前沿技术保持持续关注和学习,愿意持续投入研究和解决挑战性问题;\n5.较强的问题分析和解决能力,良好的团队协作能力;",
+    "publish_date": "2026-12-04",
+    "job_type": "实习"
+  },
+  {
+    "platform": "niuke",
+    "job_id": "466451",
+    "title": "算法工程师",
+    "company": "小红书",
+    "city": "杭州",
+    "salary": "500-1000/天",
+    "url": "https://www.nowcoder.com/jobs/detail/466451",
+    "description": "本课题的研究目标是打造行业领先的多语言能力强化的大语言模型，结合业务海量的多语言互译语料，以及平台生活化特色的笔记评论数据，利用数据合成、RL冷启训练、SFT和RLHF等技术，实现：\n1、在小红书多语言大模型翻译场景取得领先效果；\n2、多语言场景下，AI搜索的检索和生成技术。\n任职资格\n1、不限年级，本科及以上在读，计算机/人工智能/软件工程等相关专业优先；\n2、扎实的编程能力和算法功底，熟练掌握Python/C++/Java等至少一种编程语言；\n3、扎实的机器学习/深度学习理论基础，有大规模推荐系统、计算广告、搜索引擎等核心算法项目经验；\n4、在顶级学术会议或期刊发表论文，或ACM编程竞赛/机器学习等竞赛获奖；\n5、良好的沟通协作能力，责任心强，积极主动，能和团队一起探索新技术，推进技术进步。\n\n1、不限年级，本科及以上在读，计算机/人工智能/软件工程等相关专业优先；\n2、扎实的编程能力和算法功底，熟练掌握Python/C++/Java等至少一种编程语言；\n3、扎实的机器学习/深度学习理论基础，有大规模推荐系统、计算广告、搜索引擎等核心算法项目经验；\n4、在顶级学术会议或期刊发表论文，或ACM编程竞赛/机器学习等竞赛获奖；\n5、良好的沟通协作能力，责任心强，积极主动，能和团队一起探索新技术，推进技术进步。",
     "publish_date": "2026-12-04",
     "job_type": "实习"
   },
@@ -1844,18 +1964,6 @@
     "salary": "150-250/天",
     "url": "https://www.shixiseng.com/intern/inn_k5npbvhsjehz?pcm=pc_SearchList",
     "description": "【职位描述】\n公司与产品概况\n物外智趣是一家聚焦儿童与家庭场景的科技公司，以原生 Agent 架构为核心，面向下一代家庭智能终端与相关服务开展产品研发与落地。产品以低龄儿童家庭为核心用户，围绕“陪伴、启发、记录、反馈”构建体验：以轻量、便携、低操作门槛的智能硬件为入口，配合家长侧应用和内容服务，核心能力覆盖儿童语音理解、多模态输入、对话控制、场景化技能编排、长期关系记忆和家长端反馈。公司处于早期创业阶段，种子轮融资完成，核心团队兼具软硬件产品与研发背景，正在持续搭建完整团队。\n\n【岗位职责】\n1. 参与 Agent 算法研发： 围绕任务规划、工具调用、执行反馈与异常恢复等模块开展开发和实验，提升任务完成效果与执行稳定性。\n2. 参与上下文与记忆优化： 研究上下文组织、信息提取、记忆更新和检索增强等方法，分析长对话与跨会话场景中的信息遗漏、冲突和错误召回问题。\n3. 参与数据与评测建设： 构建测试场景与数据集，开发自动评测脚本，分析模型输出和执行轨迹，通过对比实验验证优化效果。\n4. 开展前沿方法验证： 调研并复现 Agent 领域相关研究，完成原型开发、基线对比与实验总结，推动有效方法在实际业务中的应用。\n\n【任职要求】\n1. 计算机、人工智能、软件工程、数学、统计等相关专业。\n2. 熟练使用 Python，具备良好的编程、调试与数据处理能力，能够独立实现并验证算法模块。\n3. 了解大语言模型与 Agent 原理，对任务规划、工具调用、上下文管理、长期记忆或 RAG 中的一项或多项有学习与实践。\n4. 有相关科研、个人项目或实习经历，能够清晰说明项目目标、技术方案、实验过程与结果。\n5. 具备良好的英文文献阅读、实验分析与沟通能力，主动学习，能够将研究方法转化为可运行的实验。\n加分项\n- 有可展示的 Agent 项目、开源贡献或相关研究成果。\n- 熟悉 PyTorch、Transformers，或有模型微调、Embedding、Reranker 相关实践。\n- 有 Agent 框架开发、评测数据构建或复杂任务执行优化经验。\n- 有声学、语音信号处理或音频算法相关背景，具备 ASR、TTS、VAD、声纹识别或全双工语音交互等方向的研究或项目经验者优先。",
-    "publish_date": "2026-12-03",
-    "job_type": "实习"
-  },
-  {
-    "platform": "shixiseng",
-    "job_id": "inn_j8jnnfutd6ck",
-    "title": "AI大模型体验官",
-    "company": "博特智能",
-    "city": "深圳",
-    "salary": "薪资面议",
-    "url": "https://www.shixiseng.com/intern/inn_j8jnnfutd6ck?pcm=pc_SearchList",
-    "description": "【职位描述】\nAI大模型体验官\n我们在做什么\n我们为大学生提供 Token Plan 大模型套餐，让同学用得起 Qwen、GLM、DeepSeek、Kimi等主流模型。现在招募校园大使。\n\n【岗位职责】\n1在校园内推广 Token Plan：面向宿舍、班级、社团、实验室、技术社群做真实使用场景的介绍\n2帮同学完成第一步：注册、配置 API Key、把模型接进 WorkBuddy、DeepSeek Harness这类工具，跑通第一个 demo\n3在小红书、B站、知乎、QQ群等渠道发布真实使用体验，并招募更多同学\n\n【任职要求】\n硬性：\n1在校大学生，本科或研究生均可，专业不限\n2会用至少一种 AI 编程或 AI 办公工具：WorkBuddy、DeepSeek Harness、Claude Code、ZCode等\n3真正用过大模型 token，知道 token 怎么计费、上下文和额度是什么\n4会配置 API Key：改 base_url、在工具里选模型这类基础问题\n软性：表达清楚、说到做到、愿意主动找人聊，不社恐\n\n工作形式与时间\n线上为主，校园开展为辅；每周投入 8–15 小时，时间弹性，不影响上课和考试周\n表现优秀者可获转正机会或区域校园负责人资格\n\n你能得到\n免费 token 额度，自己的 AI 工具随便用\n第一时间接触新模型、新工具，比同学早半年上手\n真实可写进简历的项目经历和推荐信\n完整的推广培训包：话术、演示脚本、常见问题手册\n\n报名方式\n发送“简历 + 一段 200 字自我介绍”，自我介绍请写明：\n你用过哪些 AI 工具，最熟的是哪个\n你配置过哪些模型的 API Key，遇到过什么问题，怎么解决的\n你打算在自己学校怎么开展",
     "publish_date": "2026-12-03",
     "job_type": "实习"
   },
@@ -2209,18 +2317,6 @@
   },
   {
     "platform": "niuke",
-    "job_id": "466451",
-    "title": "算法工程师",
-    "company": "小红书",
-    "city": "北京",
-    "salary": "500-1000/天",
-    "url": "https://www.nowcoder.com/jobs/detail/466451",
-    "description": "本课题的研究目标是打造行业领先的多语言能力强化的大语言模型，结合业务海量的多语言互译语料，以及平台生活化特色的笔记评论数据，利用数据合成、RL冷启训练、SFT和RLHF等技术，实现：\n1、在小红书多语言大模型翻译场景取得领先效果；\n2、多语言场景下，AI搜索的检索和生成技术。\n任职资格\n1、不限年级，本科及以上在读，计算机/人工智能/软件工程等相关专业优先；\n2、扎实的编程能力和算法功底，熟练掌握Python/C++/Java等至少一种编程语言；\n3、扎实的机器学习/深度学习理论基础，有大规模推荐系统、计算广告、搜索引擎等核心算法项目经验；\n4、在顶级学术会议或期刊发表论文，或ACM编程竞赛/机器学习等竞赛获奖；\n5、良好的沟通协作能力，责任心强，积极主动，能和团队一起探索新技术，推进技术进步。\n\n1、不限年级，本科及以上在读，计算机/人工智能/软件工程等相关专业优先；\n2、扎实的编程能力和算法功底，熟练掌握Python/C++/Java等至少一种编程语言；\n3、扎实的机器学习/深度学习理论基础，有大规模推荐系统、计算广告、搜索引擎等核心算法项目经验；\n4、在顶级学术会议或期刊发表论文，或ACM编程竞赛/机器学习等竞赛获奖；\n5、良好的沟通协作能力，责任心强，积极主动，能和团队一起探索新技术，推进技术进步。",
-    "publish_date": "2026-12-03",
-    "job_type": "实习"
-  },
-  {
-    "platform": "niuke",
     "job_id": "443958",
     "title": "【华为2027届招聘】算法工程师",
     "company": "华为云",
@@ -2398,6 +2494,18 @@
     "description": "【岗位职责】\n1. 协助分析团队完成数据洞察、分析工作（可能是增长方向，或是通用方向） ；\n2. 根据业务目标，找到潜在机会点或是问题发现，并带领/协助业务&算法团队解决问题。\n\n【任职要求】\n1. 本科及以上学历，统计学、数学、物理学、计算机、经济学、社会学等相关专业优先；\n2. 逻辑思维强，具备数据敏感度，能从复杂业务问题中拆解结构、提炼规律；\n3. 掌握Claude Code/Codex 等AI工具；\n4. 对小红书多业务领域（如社区内容、商业价值等）多方向感兴趣者，并愿意往多方向学习、探索。\n5. 掌握SQL、Python等编程能力，了解A/B 实验逻辑，机器学习和因果推断者分析方法者优先；\n6. 实习 6 个月及以上者优先。",
     "publish_date": "2026-12-02",
     "job_type": "实习"
+  },
+  {
+    "platform": "ncss",
+    "job_id": "VjdeTxNYA1CmT2jYZpLBcz",
+    "title": "VLA算法工程师（博士）",
+    "company": "广州凡拓数字创意科技股份有限公司",
+    "city": "广州",
+    "salary": "40-60千元/月",
+    "url": "https://www.ncss.cn/student/jobs/detail/VjdeTxNYA1CmT2jYZpLBcz.html",
+    "description": "（1）前沿研究与探索：紧密跟踪并深入研究多模态大模型、生成式模型的最新进展。并探索和验证将这些前沿技术应用于机器人领域的可能性。\n（2）VLA模型设计与训练：主导或参与设计面向机器人的VLA大模型，通过将模仿学习和强化学习范式与大模型相结合，使其能够理解周边的三维场景以及人类指令，并输出安全、拟人化的行为决策。\n（3）世界模型与闭环仿真：研究和构建能够进行时空预测的“世界模型”作为仿真器，将大模型智能体与仿真器深度结合，从而构建一个可以安全、高效地进行虚拟测试和迭代的闭环仿真环境。\n（4）数据驱动与数据闭环：构建高效、可扩展的数据闭环系统。从海量真实数据中自动挖掘高价值的困难场景，长尾场景等，同时保证数据分布的多样性与均衡性。",
+    "publish_date": "2026-12-02",
+    "job_type": "正式"
   },
   {
     "platform": "ncss",
@@ -4009,18 +4117,6 @@
   },
   {
     "platform": "shixiseng",
-    "job_id": "inn_umtsyijqpnr0",
-    "title": "全栈开发工程师",
-    "company": "华志企业咨询",
-    "city": "深圳",
-    "salary": "薪资面议",
-    "url": "https://www.shixiseng.com/intern/inn_umtsyijqpnr0?pcm=pc_SearchList",
-    "description": "【职位描述】\n我们正在寻找具备 2 年以上 Web 开发经验的全栈开发工程师，负责平台 Web 站点、管理后台及微信小程序的开发与迭代维护，参与技术方案设计与功能全流程落地。\n\n【岗位职责】\n1、负责 Web 端产品的功能开发与日常维护，覆盖职位、投递、用户、订单及消息工单等核心业务模块\n2、负责微信小程序的开发与迭代，与 Web 端共用后端接口，保障多端功能与体验一致\n3、参与数据模型与 API 设计，落地支付、消息通知、文件上传等核心业务流程\n4、排查线上问题，持续优化产品性能与用户使用体验\n5、参与产品需求讨论，输出清晰、可落地的技术方案\n6、编写规范的类型定义与校验逻辑，保障代码可验证、易维护\n\n【任职要求】\n1、熟练使用 TypeScript 与 React，有 Next.js App Router 实际项目经验\n2、熟悉关系型数据库与 ORM 框架，能够独立设计表结构并编写业务查询\n3、具备良好的问题分析能力，能够从根因出发定位并解决问题\n4、重视代码简洁性与可维护性，规避不必要的复杂设计\n5、中文沟通流畅，能够无障碍阅读英文技术文档\n6、有微信小程序 / Taro 开发、支付系统集成、从 0 到 1 产品上线经验者优先\n\n岗位信息：\n1、工作方式：远程 / 混合办公可选，工作时间弹性\n2、薪资待遇：面议\n3、经验要求：2 年以上 Web 开发经验\n4、小型扁平化团队，可全程参与产品决策，快速看到功能上线效果\n\n有意申请者，请发送简历并附上你参与过的项目或个人作品链接。",
-    "publish_date": "2026-11-30",
-    "job_type": "实习"
-  },
-  {
-    "platform": "shixiseng",
     "job_id": "inn_shdu8xyb4dbg",
     "title": "NLP算法工程师",
     "company": "百度",
@@ -4234,18 +4330,6 @@
     "description": "工作职责\n1.机理建模与算法研发：面向工业复杂过程，构建高精度机理模型、激励响应模型等，完成过程机理抽象与偏微分方程（PDE）建模；\n2.智能仿真与快速求解：研究并实现多物理场耦合PDE的快速求解、参数化预测、降阶建模与实时仿真；探索数据-机理融合的技术方法在工业仿真、控制、优化等领域的前沿应用场景储备；\n3.工程交付与边缘部署：完成模型轻量化、推理加速与边缘部署，支撑工业在线仿真、前馈控制、工艺优化与智能决策；支持算法模型在工业为主的具体应用场景中的可靠交付落地；\n4.平台开发与产品思维：参与机器学习/深度学习方法在科学计算方向的计算引擎及平台开发；具备一定的产品抽象思维和研发经历，推动算法成果向可复用、可扩展的平台能力转化；\n任职资格\n1.人工智能、运筹学、流体力学、应用数学、计算数学、计算机、自动化等相关专业，硕士研究生学历应届毕业生；\n2.扎实掌握偏微分方程（PDE）、数值解法、计算流体力学、传热传质学基础，具备工业过程机理建模能力；\n3.特别优秀者，可适当放宽条件。",
     "publish_date": "2026-11-30",
     "job_type": "正式"
-  },
-  {
-    "platform": "niuke",
-    "job_id": "476486",
-    "title": "大模型算法工程师",
-    "company": "沃达福",
-    "city": "北京",
-    "salary": "300-600/天",
-    "url": "https://www.nowcoder.com/jobs/detail/476486",
-    "description": "岗位基本要求\n1大学本科及以上学历，计算机、人工智能、市场营销等相关专业优先\n2对人工智能技术有浓厚兴瘦，热悉常用的产品和工具，有较强的学习能力和解决问题能力\n3.具备良好的团队合作精神和沟通能力，有较强的学习能力和解决问题的能力。\n\n具备以下条件优先\n1、有Ai产品、用户产品实习经验优先：\n2、对大模型行业了解，有过Ai coding经验优先；\n岗位亮点\n1,参与大模型的用户产品探索，了解人工智能技术和产品设计前沿趋势，提升自己的产品能力。\n2,与一流的产品经理和开发团队合作，学习和掌握产品设计和开发流程，了解产品上线和运营的全过程\n3.团队氛国好，可获得丰富的实践经验，参与产品的设计、测试和优化，锻炼问题解决和团队合作能力。",
-    "publish_date": "2026-11-30",
-    "job_type": "实习"
   },
   {
     "platform": "niuke",
@@ -5192,18 +5276,6 @@
     "salary": "300-560/天",
     "url": "https://www.nowcoder.com/jobs/detail/471606",
     "description": "岗位职责\n1.智能Agent系统设计与实现\n负责面向实际业务场景的Agent系统研发，包括任务理解与拆解、工具调用、工作流编排、上下文管理、记忆管理等核心能力建设。\n2.Agent Skill与工具能力建设\n负责专业Skl、MCP工具及相关能力组件的设计与开发，完成能力接入、调用逻辑、异常处理及运行效果优化，支撑复杂业务任务落地。\n3.大模型应用能力研发\n负责LLM选型评估、Prompt/SysPrompt、结构化输出、模型调用策略及RAG等能力的研发与优化，持续提升业务场景中的准确性、稳定性和使用效果。\n4.模型效果评测与优化\n结合实际业务样本建设测试集和评测方法，开展效果分析、问题定位及方案优化，推动大模型能力持续迭代。\n5.算法服务工程化交付\n负责算法Demo、服务封装、API设计及接口文档编写，配合产品、开发和测试完成联调、验收、上线及线上问题处理。\n6.技术研究与能力建设\n跟踪大模型及相关技术发展，根据业务需要开展模型微调、RAG、自动化评测、推理优化等专项研究，并推动成熟方案在实际产品中应用。\n\n岗位要求\n1.学历要求\n硕士及以上学历，计算机、人工智能、数学、软件工程等相关专业。\n2.工作经验\n具备算法工程、大模型应用或相关研发经验，有真实业务项目的开发和落地经验，能够独立承担从方案设计、开发验证到上线迭代的工作。\n3.工程能力\n熟练使用Python,具备良好的代码和工程能力，熟悉PyTorch等主流深度学习框架。\n4.大模型应用能力\n熟悉主流大模型及其应用方式，对Agent、Prompt.RAG、工具调用、上下文管理等技术有较深入理解，并在其中至少一个方向具有实际项目经验。\n5.效果分析能力\n具备良好的问题分析和效果优化能力，能够基于业务样本、评测结果及线上反馈定位问题并提出改进方案。\n6.协作能力\n具备较强的业务理解和跨团队协作能力，能够与产品、后端、前端、测试等团队共同推进功能交付。\n7.A!工具使用能力\n熟练使用Cursor、Codex等Al开发工具，能够将相关工具应用于编码、调试、测试和研发提效。\n\n加分项\n1.有Agent、Skill、MCP或复杂工具调用系统的实际开发及上线经验。\n2.熟悉RAG、Embedding、向量检索、Rerank及相关评测方法。\n3.有大模型自动化评测、数据集建设及效果分析经验。\n4.有SFT、LoRA、DPO等模型微调经验。\n5.有GPU推理优化、Docker/K8s或模型服务部署经验。\n6.有知识产权、专利、科技情报等专业领域项目经验。\n7.有开源项目、技术文章或从0到1主导复杂算法项目的经历。",
-    "publish_date": "2026-11-30",
-    "job_type": "实习"
-  },
-  {
-    "platform": "niuke",
-    "job_id": "398550",
-    "title": "多模态大模型评测和训练",
-    "company": "上海人工智能实验室",
-    "city": "上海",
-    "salary": "300-400/天",
-    "url": "https://www.nowcoder.com/jobs/detail/398550",
-    "description": "1.参与主流多模态大模型的评测以及benchmark建立。\n2.参与多模态大模型的训练和微调。\n3.将研究成果投稿到机器学习/计算机视觉顶会顶刊。\n\n1.计算机、人工智能、软件工程等相关专业在读硕博生和高潜本科生。\n2.熟练掌握Python、PyTorch 等编程语言和深度学习框架，有较强的工程实现能力。\n3.熟悉经典的多模态大模型，如QwenVL、DeepSeek、InternVL、GPT-4o、Gemini等。\n4.在CVPR、ICCV、ECCV、NeurIPS、ICML、ICLR等人工智能会议上发表论文者优先。\n5.能线下实习6个月及以上 (实习地点：上海徐汇区国际传媒港L1栋)。\n\n【薪资福利】\n本硕每天300元，博士每天400元，有餐补，实验室有健身房和各种体育运动场地，组内算力充足，Mentor有丰富的工程项目和论文发表经验(Google Scholar累计3000余次引用，多篇TPAMI/CVPR/ICCV/ECCV/NeurIPS中稿论文)，实习期间表现优秀的同学可以推荐申请联培博士/星启计划/海外名校读博机会。",
     "publish_date": "2026-11-30",
     "job_type": "实习"
   },
@@ -45111,39 +45183,5 @@
     "url": "https://www.ncss.cn/student/jobs/detail/2efBnQtvzu4HTS95618Jda.html",
     "description": "1、遵守并执行公司及部门的各项规章制度与会议决议，服从工作安排与任务分配；\n2、依据客户技术资料与标准，辅助完成所负责产品的工艺规程、作业指导书及 NC 程序的編制、优化与固化工作；\n3、深入生产现场，识别、协调并解决制造过程中的工艺与技术问题，保障生产顺利进行；\n4、负责所承接产品的首件试制工作，完成工艺验证、程序固化与参数优化，准备并参与相关工艺评审；\n5、参与新项目工艺策划，介入技术难点讨论，协助制定加工方案与技术路线；\n6、负责维护信息系统中相关工艺数据，对数据的准确性负责；\n7、参与部门标准化建设，总结验证成熟的工艺方法、参数与经验，并录人标准化数据库；\n8、与部门内外相关人员保持高效沟通，配合完成技能学习与知识传递工作；\n9、执行岗位5S管理要求，遵于公司保密制度及规定，履行信息安全保密义务。",
     "publish_date": "2026-09-07"
-  },
-  {
-    "platform": "shixiseng",
-    "job_id": "inn_umxb8qopaqxn",
-    "title": "产品经理实习生",
-    "company": "Jobright",
-    "city": "杭州",
-    "salary": "300/天",
-    "url": "https://www.shixiseng.com/intern/inn_umxb8qopaqxn?pcm=pc_SearchList",
-    "description": "【职位描述】\n产品经理实习生（AI 产品方向）\n\n岗位介绍\n我们正在寻找一位对 AI 产品有兴趣、愿意深入业务并且能够独立推进事情的产品经理实习生。\n你将参与出海 AI 产品的功能设计、商业化需求、用户与产品调研，也会参与内部平台和工具的开发。我们鼓励使用 AI 工具和 Vibe Coding，把想法快速做成原型、工具或可验证的功能。\n\n【岗位职责】\n参与出海 AI 产品的功能设计，协助推进商业化相关需求，包括用户场景梳理、方案设计、需求文档和上线跟进。\n参与内部平台和系统的建设，从需求分析、原型设计到开发测试，推动功能落地。\n与设计、研发及业务团队配合，跟进需求排期、测试和上线，确保项目按计划推进。\n使用 AI 工具快速完成原型、脚本、内部工具或功能验证，帮助团队提高探索和交付效率。\n\n【任职要求】\n28届及以后毕业生，本科及以上学历，有产品实习经验优先，优秀应届生也可考虑。\n英语流利，能够将英语作为日常工作语言，适应海外业务环境。\n对生成式 AI、LLMs、AI Agents、C 端应用有浓厚兴趣，愿意主动学习新的行业和业务内容。\n逻辑清晰，能够把复杂、模糊的问题拆解清楚，并形成明确的判断和行动方案。\n做事认真、有耐心，能够沉下心把具体事情做好，持续跟进细节并推动结果落地。\n具备 Vibe Coding 能力，知道如何借助 AI 将想法快速实现为可运行的原型、工具或功能验证，并愿意动手调试和迭代。\n加分项\n会使用 Figma 进行简单的原型设计。\n熟悉 Notion、飞书或其他项目管理与文档工具。\n有产品、创业、研发、用户研究或深度用户调研相关实习或项目经历。\n有独立使用 AI 工具完成项目、自动化脚本或小型应用的经历。\n\n出勤要求\n每周出勤4天，实习期 6 个月以上。\n\n你能收获什么\n在 AI-native 团队中，参与真实的海外业务，接触增长团队一线真实的工作内容和业务经验。\n深入参与产品、增长、商业化、用户研究和内部平台等多类业务，承担真实且完整的工作。\n参与多个从 0 到 1 的需求设计、开发和上线项目，了解产品从想法到落地的完整过程。\n与来自字节、腾讯、网易等公司的同事一起工作，感受不同团队的工作方式和经验。",
-    "publish_date": "2026-09-06"
-  },
-  {
-    "platform": "shixiseng",
-    "job_id": "inn_1t57kghjquel",
-    "title": "后端开发实习生",
-    "company": "生数科技",
-    "city": "北京",
-    "salary": "薪资面议",
-    "url": "https://www.shixiseng.com/intern/inn_1t57kghjquel?pcm=pc_SearchList",
-    "description": "【岗位职责】\n- 参与推理平台功能的设计与开发，包括算力调度、模型集成、工作流开发、链路时延优化等。\n- 负责推理平台的日常运维和问题排查，保障平台的稳定性和可用性。\n- 其他内部系统的开发和维护，如数据平台、标注平台、人审平台等。\n\n【任职要求】\n- 计算机相关专业在读。\n- 熟练掌握至少一种后端编程语言（Python/Go等），有良好的编码习惯。\n- 了解基础的数据结构和算法，具备基本的数据库（MySQL/PostgreSQL）和缓存（Redis）使用经验。\n- 熟练使用 Agent 工具（Claude Code、Codex 等）。\n- 具备良好的沟通能力和团队协作精神，能够主动学习并完成任务。\n- 每周可保证4天及以上实习时间，实习期不少于3个月。",
-    "publish_date": "2026-09-06"
-  },
-  {
-    "platform": "niuke",
-    "job_id": "401709",
-    "title": "【28年毕业】图片/大模型算法实习工程师",
-    "company": "快手",
-    "city": "杭州",
-    "salary": "400-410/天",
-    "url": "https://www.nowcoder.com/jobs/detail/401709",
-    "description": "1、负责电商场景下计算机视觉相关模型的优化与迭代，包括但不限于商品主体识别、智能扩图、模特穿衣、图像生成、live图、图像表征理解、图像相似度打分、向量召回等任务，提升对商品理解，构建结构化商品库，优化商品素材；\n2、能够跟踪和探索最新计算机视觉和多模态前沿技术，应用到商品图片生成、商品表征、AIGC等场景，提升电商智能化能力；\n3、跟踪最新agent技术演进，落地应用到AIGC场景，带来增量业务收益；\n\n1、硕士及以上学历，计算机、数学等相关专业；\n2、扎实的编程基础，精通至少一门编程语言；对目前主流的深度学习平台：tensorflow、pytorch等，至少对其中一个有上手经验；\n3、在计算机视觉、多模态、深度学习、agent技术某个领域有较深入的研究，包括但不限于：图像视频理解、检测、分割、动作识别、多模态、diffussion、少样本学习、RL等；\n4、能够积极创新，乐于面对挑战，有团队意识，与他人合作良好，最好具有团队协作的经验；\n5、有论文和竞赛名次优先。",
-    "publish_date": "2026-09-06",
-    "job_type": "实习"
   }
 ]
